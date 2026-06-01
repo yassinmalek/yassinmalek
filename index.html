@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yassin Malek | Profile</title>
+  <style>
+    :root {
+      --bg: #f7f3ed;
+      --text: #1f2933;
+      --muted: #64748b;
+      --card: #ffffff;
+      --accent: #16324f;
+      --border: #d7dce2;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    header {
+      min-height: 76vh;
+      padding: 24px;
+      background: linear-gradient(135deg, #16324f, #315d82);
+      color: white;
+      display: flex;
+      flex-direction: column;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      justify-content: center;
+    }
+
+    nav a { color: white; opacity: 0.95; }
+
+    .hero {
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      font-size: .78rem;
+      font-weight: 800;
+      opacity: .75;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 9vw, 6.5rem);
+      line-height: .95;
+      margin: 0 0 18px;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.05;
+      margin: 0 0 18px;
+    }
+
+    h3 { margin: 0 0 8px; }
+
+    .subtitle {
+      font-size: clamp(1.1rem, 2vw, 1.45rem);
+      max-width: 720px;
+      margin: 0 auto 30px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 22px;
+      border-radius: 999px;
+      border: 2px solid rgba(255,255,255,.8);
+      color: white;
+      font-weight: 800;
+    }
+
+    .button.primary {
+      background: white;
+      color: var(--accent);
+      border-color: white;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card, .item, .audio-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 26px;
+      box-shadow: 0 14px 35px rgba(15, 23, 42, .06);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .item p, .audio-card p { color: var(--muted); }
+
+    .audio-list {
+      display: grid;
+      gap: 18px;
+    }
+
+    audio { width: 100%; margin-top: 8px; }
+
+    .contact {
+      text-align: center;
+      border-bottom: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 800px) {
+      .grid { grid-template-columns: 1fr; }
+      nav { justify-content: flex-start; }
+      .hero { margin-top: 90px; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#cv">CV</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#radio">Radio</a>
+      <a href="#writing">Writing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="hero">
+      <p class="eyebrow">Personal Profile</p>
+      <h1>Yassin Malek</h1>
+      <p class="subtitle">
+        American Studies scholar, political science minor, writer, and radio host.
+      </p>
+      <div class="buttons">
+        <a class="button primary" href="#cv">View CV</a>
+        <a class="button" href="#writing">Writing Samples</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <p class="eyebrow">About</p>
+      <h2>Profile</h2>
+      <p>
+        Welcome to my personal profile website. This space brings together my academic background,
+        professional materials, certifications, radio work, and selected writing samples.
+      </p>
+      <p>
+        I am currently building this page as a central hub for my CV, certifications, audio work,
+        and writing portfolio.
+      </p>
+    </section>
+
+    <section id="cv">
+      <div class="card">
+        <p class="eyebrow">CV</p>
+        <h2>Curriculum Vitae</h2>
+        <p>
+          My CV will be added here. For now, visitors can contact me directly to request the latest version.
+        </p>
+        <a href="mailto:yassinmalek2205@gmail.com?subject=CV Request">Request my CV →</a>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <p class="eyebrow">Credentials</p>
+      <h2>Certifications</h2>
+      <div class="grid">
+        <article class="item">
+          <h3>Certification One</h3>
+          <p>Details coming soon.</p>
+        </article>
+        <article class="item">
+          <h3>Certification Two</h3>
+          <p>Details coming soon.</p>
+        </article>
+        <article class="item">
+          <h3>Certification Three</h3>
+          <p>Details coming soon.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="radio">
+      <p class="eyebrow">Audio</p>
+      <h2>Radio Show</h2>
+      <p>
+        Selected radio show audio will be added here. You can later replace this section with Spotify,
+        SoundCloud, YouTube, Google Drive, or direct MP3 links.
+      </p>
+      <div class="audio-list">
+        <div class="audio-card">
+          <h3>Episode / Segment One</h3>
+          <p>Audio link coming soon.</p>
+        </div>
+        <div class="audio-card">
+          <h3>Episode / Segment Two</h3>
+          <p>Audio link coming soon.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="writing">
+      <p class="eyebrow">Selected Work</p>
+      <h2>Writing Samples</h2>
+      <div class="grid">
+        <article class="item">
+          <h3>Writing Sample One</h3>
+          <p>Summary and link coming soon.</p>
+        </article>
+        <article class="item">
+          <h3>Writing Sample Two</h3>
+          <p>Summary and link coming soon.</p>
+        </article>
+        <article class="item">
+          <h3>Writing Sample Three</h3>
+          <p>Summary and link coming soon.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Interested in my work or want to get in touch?</p>
+      <a href="mailto:yassinmalek2205@gmail.com" class="button primary" style="background:#16324f;color:white;border-color:#16324f;">Email Me</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Yassin Malek. All rights reserved.</p>
+  </footer>
+</body>
+</html>
